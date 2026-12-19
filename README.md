@@ -12,6 +12,7 @@ An interactive **Power BI Web** executive dashboard analyzing chocolate shipment
 * **Data Model (Star Schema):**
   * **Fact Table:** `shipments` (`ShipmentID`, `Shipdate`, `Amount`, `Boxes`, `Order_Status`, `PID`, `SPID`, `GID`)
   * **Dimension Tables:** `products`, `people` (including dynamic **Image URL** profile photos), `locations`, and `calendar`.
+  * <img width="1312" height="517" alt="image" src="https://github.com/user-attachments/assets/a3ba2370-058d-48cb-b07d-883ee7cc1d93" />
 
 ## 🧮 Key Metrics & Explicit DAX Measures
 * **Total Amount:** `SUM(shipments[Amount])`
