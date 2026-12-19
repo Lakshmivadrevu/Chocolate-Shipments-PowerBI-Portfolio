@@ -13,8 +13,7 @@
 An interactive **Power BI Web** executive dashboard analyzing chocolate shipment performance—tracking current-year vs. prior-year revenue and box trends, geographic distribution, and individual salesperson results.
 
 ## 📊 Dashboard Preview
-![Chocolate Shipments Dashboard Overview](dashboard_overview.png)
-*(Tip: Replace `dashboard_overview.png` with your exact uploaded image filename—drag and drop your PNGs directly into GitHub's editor to embed multiple pages!)*
+<img width="1470" height="956" alt="Screenshot 2026-12-18 at 7 03 41 AM" src="https://github.com/user-attachments/assets/79139cc1-a526-4d44-be8f-5c19bc601ff9" />
 
 ## 🗂️ Data Architecture & Modeling
 * **Source Data:** Multi-sheet Excel dataset hosted via GitHub Raw Web URL (`sample-chocolate-shipments-data-all-Apr-2025.xlsx`).
